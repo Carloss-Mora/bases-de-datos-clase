@@ -1,0 +1,16 @@
+{% extends 'gestion/base.html' %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="page-section text-center py-5">
+    <h1 class="page-title">Bienvenido a SI Restaurante</h1>
+    <p class="lead">Regístrate o inicia sesión para acceder al panel de administración.</p>
+    {% if user.is_authenticated %}
+        <a class="btn btn-primary" href="{% url 'dashboard' %}">Ir al panel</a>
+    {% else %}
+        <a class="btn btn-primary me-2" href="{% url 'login' %}">Iniciar sesión</a>
+        <a class="btn btn-success" href="{% url 'register' %}">Registrarme</a>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends 'gestion/base.html' %}
+
+{% block title %}Panel de administrador{% endblock %}
+
+{% block content %}
+<div class="page-section">
+    <h1 class="page-title">Bienvenido, {{ usuario.username }}</h1>
+    <p class="lead">Este es el panel exclusivo para administradores.</p>
+    <div class="row g-3 mt-4">
+        <div class="col-md-4"><div class="dashboard-card card"><div class="card-body"><h5>Total clientes</h5><p>{{ total_clientes }}</p></div></div></div>
+        <div class="col-md-4"><div class="dashboard-card card"><div class="card-body"><h5>Total empleados</h5><p>{{ total_empleados }}</p></div></div></div>
+        <div class="col-md-4"><div class="dashboard-card card"><div class="card-body"><h5>Total mesas</h5><p>{{ total_mesas }}</p></div></div></div>
+        <div class="col-md-4"><div class="dashboard-card card"><div class="card-body"><h5>Total platos</h5><p>{{ total_platos }}</p></div></div></div>
+        <div class="col-md-4"><div class="dashboard-card card"><div class="card-body"><h5>Total órdenes</h5><p>{{ total_ordenes }}</p></div></div></div>
+        <div class="col-md-4"><div class="dashboard-card card"><div class="card-body"><h5>Total facturas</h5><p>{{ total_facturas }}</p></div></div></div>
+    </div>
+</div>
+{% endblock %}

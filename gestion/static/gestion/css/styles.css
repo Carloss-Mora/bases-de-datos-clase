@@ -1,0 +1,178 @@
+/* Estilos globales para la aplicación de gestión */
+
+body {
+    background-color: #eef3f8;
+    color: #2e3a59;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #1f3d7a 0%, #27558e 100%);
+}
+
+.navbar-brand,
+.nav-link {
+    color: #f5f8ff !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffd966 !important;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.page-section {
+    background: #ffffff;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 18px 42px rgba(47, 66, 93, 0.08);
+    margin-bottom: 2rem;
+}
+
+.page-title {
+    color: #1f3a64;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.table-custom {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: #ffffff;
+    box-shadow: 0 12px 24px rgba(47, 66, 93, 0.08);
+}
+
+.table-custom th,
+.table-custom td {
+    border: none;
+    vertical-align: middle;
+}
+
+.table-custom thead {
+    background: #1f3a64;
+}
+
+.table-custom thead th {
+    color: #ffffff;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table-custom tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table-custom tbody tr:hover {
+    background: rgba(31, 58, 100, 0.05);
+}
+
+.btn-primary,
+.btn-success,
+.btn-danger,
+.btn-secondary {
+    border-radius: 999px;
+    padding: 0.7rem 1.4rem;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #1f3a64;
+    border-color: #1f3a64;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+.btn-danger:hover,
+.btn-secondary:hover {
+    opacity: 0.92;
+}
+
+.btn-success {
+    background-color: #2f7a4a;
+    border-color: #2f7a4a;
+}
+
+.btn-danger {
+    background-color: #c53d3d;
+    border-color: #c53d3d;
+}
+
+.card,
+.form-card,
+.confirm-card {
+    border: none;
+    border-radius: 1.2rem;
+    box-shadow: 0 18px 32px rgba(47, 66, 93, 0.08);
+}
+
+.form-card {
+    padding: 2rem;
+    background: #ffffff;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #36415b;
+}
+
+.form-control {
+    border-radius: 0.85rem;
+    border: 1px solid #d6dce9;
+    background: #f8fbff;
+    padding: 0.85rem 1rem;
+}
+
+.form-control:focus {
+    border-color: #1f3a64;
+    box-shadow: none;
+}
+
+.alert {
+    border-radius: 1rem;
+}
+
+.alert-warning {
+    background-color: #fff4d5;
+    color: #5b4a0c;
+}
+
+.alert-success {
+    background-color: #dff5e0;
+    color: #1c5d32;
+}
+
+.alert-danger {
+    background-color: #fbe3e1;
+    color: #8a2622;
+}
+
+.card .card-body h1,
+.card .card-body h3 {
+    color: #1f3a64;
+}
+
+.dashboard-card {
+    border-radius: 1rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), #ffffff);
+    border: 1px solid rgba(31, 58, 100, 0.08);
+}
+
+.dashboard-card .card-body {
+    padding: 1.6rem;
+}
+
+.dashboard-card h5 {
+    color: #1f3a64;
+    font-weight: 700;
+}
+
+.dashboard-card p {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0;
+}
